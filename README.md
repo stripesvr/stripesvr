@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/stripes-banner-v2.png" alt="Stripes - Open Source The World" width="100%">
+  <img src=".github/stripes-banner-v3.png" alt="Stripes - Open Source The World" width="100%">
 </p>
 
 <p align="center">
