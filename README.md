@@ -29,5 +29,3 @@ My motto is $\color{#FF6A1C}{\textsf{Open Source The World}}$. Games are more fu
 - $\color{#FF6A1C}{\textsf{Shiesty Open Source}}$ Shiesty, opened up the same way. [Repo](https://github.com/stripesvr/Shiesty-Open-Source)
 - $\color{#FF6A1C}{\textsf{il2cpp-metadata-decryptor}}$ decrypts protected Unity game metadata straight from an APK. [Repo](https://github.com/stripesvr/il2cpp-metadata-decryptor)
 - $\color{#FF6A1C}{\textsf{StripesHub}}$ the source for the [stripes.lol](https://stripes.lol) website. [Repo](https://github.com/stripesvr/StripesHub)
-
-Bug reports, fixes and ideas are welcome on any repo.
